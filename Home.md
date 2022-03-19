@@ -1,3 +1,4 @@
-Welcome to the Font Helper wiki!
+# Welcome to the Font Helper wiki!
 
-![Font Helper logo](https://raw.githubusercontent.com/Lakamfo/fonts_helper/main/images/white_logo.png)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Lakamfo/fonts_helper/main/images/white_logo.png"/>
